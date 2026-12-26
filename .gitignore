@@ -1,0 +1,57 @@
+node_modules/
+dist/
+.vite/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+venv/
+.env
+frontend/.env
+backend/.env
+*.dll
+*.so
+*.o
+*.exe
+*.obj
+*.exp
+*.lib
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# Dependencies
+node_modules/
+
+# Frontend build files
+frontend/dist/
+dist/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Compiled C binaries
+*.dll
+*.so
+*.o
+*.exe
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
